@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/nickwells/location.mod/location"
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 )
 
 // checkStr confirms that the string is as expected and prints an error if
